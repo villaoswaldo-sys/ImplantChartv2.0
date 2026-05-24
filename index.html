@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ImplantChart™ — Digital Odontogram for Peri-Implant Research</title>
+    <meta name="description" content="Digital odontogram for peri-implant research. EFP 2026. Schwarz/Monje 2019, Zucchelli 2019, WW2017/AO-AAP 2024." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      body { font-family: 'DM Sans', 'Segoe UI', system-ui, -apple-system, sans-serif; }
+      /* Responsive */
+      @media (max-width: 600px) {
+        .resp-grid-2 { grid-template-columns: 1fr !important; }
+        .resp-grid-3 { grid-template-columns: 1fr 1fr !important; }
+        .resp-grid-4 { grid-template-columns: 1fr 1fr !important; }
+        .resp-tabs { gap: 1px !important; }
+        .resp-tabs button { min-width: 55px !important; font-size: 9px !important; padding: 6px 2px !important; }
+        .resp-header { padding: 8px 10px !important; }
+        .resp-header-title { font-size: 18px !important; }
+        .resp-header-sub { font-size: 9px !important; }
+        .resp-nav button { font-size: 11px !important; padding: 6px 12px !important; }
+      }
+      @media (min-width: 601px) and (max-width: 900px) {
+        .resp-grid-3 { grid-template-columns: 1fr 1fr !important; }
+      }
+      @media print {
+        .no-print { display: none !important; }
+        .print-hide { display: none !important; }
+        body { background: #FFF !important; }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
